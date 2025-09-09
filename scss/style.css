@@ -1703,7 +1703,7 @@ button.next {
 .firstt-image {
   width: 33%;
   height: 800px;
-  background-image: url("/assets/fourteen1.png");
+  background-image: url("../assets/fourteen1.png");
   background-size: cover;
   background-repeat: no-repeat;
   margin-top: 50px;
@@ -1721,7 +1721,7 @@ button.next {
 .secondd-image {
   width: 33%;
   height: 800px;
-  background-image: url("/assets/fourteen2.png");
+  background-image: url("../assets/fourteen2.png");
   background-size: cover;
   background-repeat: no-repeat;
   margin-top: 50px;
@@ -1749,7 +1749,7 @@ button.next {
 .thirdd-image {
   width: 33%;
   height: 800px;
-  background-image: url("/assets/fourteen3.png");
+  background-image: url("../assets/fourteen3.png");
   background-size: cover;
   background-repeat: no-repeat;
   margin-top: 50px;
