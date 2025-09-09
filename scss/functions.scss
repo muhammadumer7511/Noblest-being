@@ -1,0 +1,23 @@
+@function color($key) {
+  @return map-get($colors, $key);
+}
+
+@function space($key) {
+  @return map-get($spacings, $key);
+}
+
+@function font($key) {
+  @return map-get($font-sizes, $key);
+}
+
+@function shadow($level) {
+  @return map-get($shadow-levels, $level);
+}
+
+@function darken-color($color, $amount: 10%) {
+  @return darken($color, $amount);
+}
+
+@function lighten-color($color, $amount: 40%) {
+  @return lighten($color, $amount);
+}

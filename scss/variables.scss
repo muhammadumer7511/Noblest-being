@@ -1,0 +1,78 @@
+$colors: (
+  primary: black,
+  secondary: #f4f4f4,
+  white: #fff,
+  light-gray: rgb(181, 181, 181),
+  border: black,
+  accent: rgb(101, 90, 90),
+  light-accent: rgb(231, 235, 235)
+);
+
+$spacings: (
+  xs: 2px,
+  small: 10px,
+  medium: 20px,
+  large: 50px,
+  xlarge: 100px,
+  huge: 150px
+);
+
+$font-sizes: (
+  xs: 10px,
+  small: 12px,
+  medium: 18px,
+  large: 30px,
+  xlarge: 50px,
+  huge: 75px
+);
+
+$breakpoints: (
+  xs: 480px,
+  sm: 560px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1200px,
+  xxl: 1400px
+);
+
+$eight-section-heights: (
+  230 330 135,
+  330 350 140,
+  350 365 150,
+  365 400 155,
+  400 440 165,
+  440 480 175,
+  480 520 185,
+  520 560 200,
+  560 600 230,
+  600 640 250,
+  640 680 260,
+  680 720 270,
+  720 760 280,
+  760 800 290,
+  800 840 300,
+  840 880 310,
+  880 920 320,
+  920 960 330,
+  960 1000 340,
+  1000 1060 350,
+  1060 1100 360,
+  1100 1140 370,
+  1140 1180 380,
+  1180 1250 400,
+  1250 1400 420
+);
+
+$noble-font-sizes: (
+  max 350 1vh,
+  min 350 max 540 2vh,
+  min 540 max 800 3vh,
+  min 800 max 1000 4vh,
+  min 1000 max 1200 5vh,
+  min 1200 max 9999 6vh
+);
+
+$shadow-levels: (
+  light: 0 4px 10px rgba(0, 0, 0, 0.15),
+  medium: 0 3px 6px rgba(0, 0, 0, 0.2)
+);
